@@ -1,4 +1,4 @@
-# Lampiran UAS: Peramalan Request per Jam ELB (SARIMA)
+# Lampiran UAS: Peramalan Request per Jam ELB
 
 Kelompok: Gregorius Aldi Bagaskoro (26051905017) dan Alina Rusyda Hariadi (26051905023)
 
